@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Anjali Saste | AI &amp; Data Science Student</title>
+	<style>
+		:root {
+			--ink: #172033;
+			--muted: #667085;
+			--primary: #6c4df6;
+			--secondary: #ef6aa8;
+			--soft: #f6f4ff;
+			--white: #ffffff;
+		}
+
+		* { box-sizing: border-box; margin: 0; padding: 0; }
+		html { scroll-behavior: smooth; }
+		body {
+			color: var(--ink);
+			background: #fbfbfe;
+			font-family: "Segoe UI", Arial, sans-serif;
+			line-height: 1.6;
+		}
+		a { color: inherit; text-decoration: none; }
+		.container { width: min(1100px, 90%); margin: auto; }
+
+		header {
+			background: linear-gradient(135deg, #f3efff, #fff4f8);
+			min-height: 100vh;
+			display: flex;
+			flex-direction: column;
+		}
+		nav {
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			padding: 24px 0;
+		}
+		.logo { font-size: 1.35rem; font-weight: 800; letter-spacing: .5px; }
+		.logo span { color: var(--primary); }
+		nav ul { display: flex; gap: 28px; list-style: none; color: var(--muted); font-size: .95rem; }
+		nav a:hover { color: var(--primary); }
+		.hero { flex: 1; display: grid; grid-template-columns: 1.15fr .85fr; align-items: center; gap: 70px; padding: 50px 0 90px; }
+		.eyebrow { color: var(--primary); font-weight: 700; letter-spacing: 2px; text-transform: uppercase; font-size: .8rem; }
+		h1 { font-size: clamp(2.7rem, 7vw, 5rem); line-height: 1.05; margin: 16px 0; }
+		h1 span { color: var(--primary); }
+		.hero p { color: var(--muted); font-size: 1.12rem; max-width: 570px; }
+		.button { display: inline-block; margin-top: 28px; padding: 13px 25px; border-radius: 30px; background: var(--primary); color: white; font-weight: 700; box-shadow: 0 10px 22px #6c4df633; }
+		.button:hover { transform: translateY(-2px); background: #5639dd; }
+		.portrait { width: min(330px, 75vw); height: min(330px, 75vw); margin: auto; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(145deg, var(--primary), var(--secondary)); box-shadow: 20px 25px 0 #e8e2ff; }
+		.portrait div { width: 86%; height: 86%; border-radius: 50%; display: grid; place-items: center; background: var(--white); color: var(--primary); font-size: 5rem; font-weight: 800; }
+
+		section { padding: 90px 0; }
+		.section-title { text-align: center; margin-bottom: 42px; }
+		.section-title h2 { font-size: 2.2rem; margin-bottom: 8px; }
+		.section-title p { color: var(--muted); }
+		.about-grid, .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+		.card { background: var(--white); border: 1px solid #eeeafa; border-radius: 18px; padding: 30px; box-shadow: 0 12px 35px #20204b08; }
+		.card h3 { color: var(--primary); margin-bottom: 12px; }
+		.card p { color: var(--muted); }
+		.skills, .hobbies { background: var(--soft); }
+		.tag-list { display: flex; flex-wrap: wrap; gap: 15px; justify-content: center; }
+		.tag { background: white; border-radius: 12px; padding: 16px 25px; font-weight: 700; box-shadow: 0 8px 20px #6c4df614; }
+		.tag::before { content: "✦"; color: var(--secondary); margin-right: 8px; }
+		.contact-card { text-align: center; }
+		.contact-card strong { display: block; margin-bottom: 4px; color: var(--ink); }
+		.contact-card a { color: var(--primary); }
+		footer { padding: 25px 0; text-align: center; color: var(--muted); font-size: .9rem; background: #f1effa; }
+
+		@media (max-width: 700px) {
+			nav { align-items: flex-start; gap: 15px; }
+			nav ul { gap: 12px; flex-wrap: wrap; justify-content: flex-end; font-size: .82rem; }
+			.hero, .about-grid, .contact-grid { grid-template-columns: 1fr; text-align: center; }
+			.hero { gap: 45px; padding-top: 35px; }
+			.hero p { margin: auto; }
+			section { padding: 65px 0; }
+			.card { padding: 24px; }
+		}
+	</style>
+</head>
+<body>
+	<header id="home">
+		<div class="container">
+			<nav>
+				<a class="logo" href="#home">Anjali<span>.</span></a>
+				<ul>
+					<li><a href="#about">About</a></li>
+					<li><a href="#skills">Skills</a></li>
+					<li><a href="#hobbies">Hobbies</a></li>
+					<li><a href="#contact">Contact</a></li>
+				</ul>
+			</nav>
+			<div class="hero">
+				<div>
+					<div class="eyebrow">Hello, I’m</div>
+					<h1>Anjali <span>Saste</span></h1>
+					<p>A curious and dedicated Third Year Artificial Intelligence &amp; Data Science student, passionate about building meaningful solutions with technology and creativity.</p>
+					<a class="button" href="#contact">Let’s Connect</a>
+				</div>
+				<div class="portrait" aria-label="Anjali Saste initials"><div>AS</div></div>
+			</div>
+		</div>
+	</header>
+
+	<main>
+		<section id="about">
+			<div class="container">
+				<div class="section-title"><h2>About Me</h2><p>Discover my journey and what inspires me.</p></div>
+				<div class="about-grid">
+					<article class="card"><h3>Who I Am</h3><p>I am Anjali Saste, an enthusiastic student exploring the world of artificial intelligence and data science. I enjoy learning new concepts, solving problems, and turning ideas into practical experiences.</p></article>
+					<article class="card"><h3>Education</h3><p><strong>Third Year — Artificial Intelligence &amp; Data Science</strong><br>Currently developing a strong foundation in programming, data analysis, machine learning, and modern web technologies.</p></article>
+				</div>
+			</div>
+		</section>
+
+		<section class="skills" id="skills">
+			<div class="container"><div class="section-title"><h2>My Skills</h2><p>Tools I use to learn, create, and grow.</p></div><div class="tag-list"><span class="tag">Python</span><span class="tag">C++</span><span class="tag">HTML</span><span class="tag">Git</span></div></div>
+		</section>
+
+		<section class="hobbies" id="hobbies">
+			<div class="container"><div class="section-title"><h2>Beyond the Code</h2><p>Passions that keep me inspired and balanced.</p></div><div class="tag-list"><span class="tag">Dancing</span><span class="tag">Movies</span><span class="tag">Adventure</span></div></div>
+		</section>
+
+		<section id="contact">
+			<div class="container"><div class="section-title"><h2>Let’s Connect</h2><p>I’m always open to learning, collaborating, and meeting new people.</p></div><div class="contact-grid"><div class="card contact-card"><strong>Email</strong><a href="mailto:anjali.saste@example.com">anjali.saste@example.com</a></div><div class="card contact-card"><strong>Location</strong><span>India</span></div></div></div>
+		</section>
+	</main>
+	<footer>&copy; 2025 Anjali Saste. Designed with curiosity and creativity.</footer>
+</body>
+</html>
